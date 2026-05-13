@@ -1,1 +1,2 @@
 # -Registration_Form
+This is a GUI based Registration form project developed using Python and Tkinter.It collects user data like name, age, mobile number, email, gender, and address.When the user clicks the Register button, the program checks if all fields are filled.if any field is empty ,it shows an error message using messagebox.if all data is valid , it shows a success message and stores the data in a text file using file handling. There is also a clear buttom which resets all inputs fields.
